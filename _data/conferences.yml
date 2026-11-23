@@ -1,6 +1,6 @@
 ---
 # Computer systems research conference deadlines
-# Last refreshed: 2026-11-10
+# Last refreshed: 2026-11-23
 #
 # Format notes (see README.md):
 #   - deadline: "YYYY-MM-DD HH:MM" (24h). Use "TBA" when the next CFP is unpublished.
@@ -11,35 +11,15 @@
 
 # --- Confirmed upcoming deadlines ---
 
-- name: PLDI
-  description: ACM SIGPLAN Conference on Programming Language Design and Implementation
+- name: CCGrid
+  description: IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing
   year: 2027
-  date: "June 5-11"
-  place: Atlanta, Georgia, USA
-  link: https://pldi27.sigplan.org/
-  deadline: "2026-11-12 23:59"
-  comment: Single round; part of FCRC 2027, submission deadline AoE (UTC-12), no separate abstract
-  tags: [PL]
-
-- name: ISCA
-  description: International Symposium on Computer Architecture
-  year: 2027
-  date: "June 5-9"
-  place: Atlanta, Georgia, USA
-  link: https://iscaconf.org/isca2027/submit/callforpapers.php
-  deadline: "2026-11-16 23:59"
-  comment: Main track; part of FCRC 2027, single round, abstract November 9 (AoE, 23:59). Industry track paper Dec 13
-  tags: [ARCH]
-
-- name: ICPE
-  description: ACM/SPEC International Conference on Performance Engineering
-  year: 2027
-  date: "May 24-28"
-  place: Gothenburg, Sweden
-  link: https://icpe2027.spec.org/call-for-contributions/
-  deadline: "2026-11-16 23:59"
-  comment: 18th ICPE; research track, abstract registration November 9 (AoE)
-  tags: [PAR, MEAS]
+  date: "May 24-27"
+  place: Dallas-Fort Worth, Texas, USA
+  link: https://hpcclab.org/ccgrid27/
+  deadline: "2026-12-01 23:59"
+  comment: Abstract registration November 24 (AoE)
+  tags: [HPC, PAR, CLOUD]
 
 - name: VLDB
   description: International Conference on Very Large Data Bases (PVLDB Vol. 20)
@@ -55,16 +35,6 @@
     - "2027-03-01 17:00"
   comment: PVLDB Vol. 20 rolling monthly deadlines (1st of each month, 5pm PT, through March 2027); abstract due the 25th prior
   tags: [DB, STOR]
-
-- name: CCGrid
-  description: IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing
-  year: 2027
-  date: "May 24-27"
-  place: Dallas-Fort Worth, Texas, USA
-  link: https://hpcclab.org/ccgrid27/
-  deadline: "2026-12-01 23:59"
-  comment: Abstract registration November 24 (AoE)
-  tags: [HPC, PAR, CLOUD]
 
 - name: MobiSys
   description: ACM International Conference on Mobile Systems, Applications, and Services
@@ -83,13 +53,13 @@
   place: Kyoto, Japan
   link: https://middleware-conf.github.io/2027/
   deadline: "2026-12-04 23:59"
-  comment: Winter cycle (Cycle 1), abstract November 27 (AoE). Summer cycle paper June 4, 2027
+  comment: Winter cycle (Cycle 1), abstract November 27. No timezone stated on CFP (treating as 23:59 AoE). Summer cycle paper June 4, 2027
   tags: [OS, NET]
 
 - name: ICS
   description: ACM International Conference on Supercomputing
   year: 2027
-  date: "June 5-11"
+  date: "June 5-8"
   place: Atlanta, Georgia, USA
   link: https://klab-ai3.github.io/ics2027/
   deadline: "2026-12-07 23:59"
@@ -114,18 +84,28 @@
   place: New York, New York, USA
   link: https://ispass.org/2027/cfp/
   deadline: "2026-12-18 23:59"
-  comment: CFP now published; full paper December 18, abstract (required) December 11 (AoE)
+  comment: Single cycle; full paper December 18, abstract (required) December 11 (AoE)
   tags: [MEAS, ARCH]
 
 - name: SIGMETRICS
   description: ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems
   year: 2027
-  date: "June 7-11"
+  date: "June 7-10"
   place: Atlanta, Georgia, USA
   link: https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html
   deadline: "2027-01-11 23:59"
-  comment: Winter round (Summer and Fall closed); final round, abstract January 4, 2027 (AoE)
+  comment: Winter round (Summer and Fall closed); final round, abstract January 4, 2027 (AoE). Part of FCRC
   tags: [MEAS]
+
+- name: ICDCS
+  description: IEEE International Conference on Distributed Computing Systems
+  year: 2027
+  date: "July 5-8"
+  place: Melbourne, Australia
+  link: https://icdcs2027.icdcs.org/
+  deadline: "2027-01-13 23:59"
+  comment: CFP published; full paper January 13, abstract registration January 6 (AoE), no extensions
+  tags: [CLOUD, OS, DIS]
 
 - name: HotOS
   description: ACM SIGOPS Workshop on Hot Topics in Operating Systems
@@ -144,10 +124,37 @@
   place: Bangkok, Thailand
   link: https://conferences.sigcomm.org/sigcomm/2027/
   deadline: "2027-02-02 23:59"
-  comment: CFP published Oct 19 2026; single hard deadline Feb 2 2027 (no time/timezone stated on CFP, treating as 23:59 AoE, verify closer); no separate abstract
+  comment: CFP published; single hard deadline Feb 2 2027 (no time/timezone stated on CFP, treating as 23:59 AoE, verify closer); no separate abstract
   tags: [NET]
 
 # --- Awaiting next CFP (deadline TBA; weekly refresh will fill these in) ---
+
+- name: PLDI
+  description: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  year: 2028
+  date: TBA
+  link: https://pldi.sigplan.org/
+  deadline: TBA
+  comment: PLDI 2027 paper deadline (November 12, 2026, AoE) has passed; PLDI 2028 CFP not yet released (expect ~November 2027, single round, AoE)
+  tags: [PL]
+
+- name: ISCA
+  description: International Symposium on Computer Architecture
+  year: 2028
+  date: TBA
+  link: https://iscaconf.org/
+  deadline: TBA
+  comment: ISCA 2027 paper deadline (November 16, 2026, AoE) has passed; ISCA 2028 CFP not yet released (expect ~November 2027)
+  tags: [ARCH]
+
+- name: ICPE
+  description: ACM/SPEC International Conference on Performance Engineering
+  year: 2028
+  date: TBA
+  link: https://icpe.spec.org/
+  deadline: TBA
+  comment: ICPE 2027 research-track paper deadline (November 16, 2026, AoE) has passed; ICPE 2028 CFP not yet released (expect ~November 2027)
+  tags: [PAR, MEAS]
 
 - name: SenSys
   description: ACM Conference on Embedded Networked Sensor Systems (Embedded AI and Sensing Systems)
@@ -267,16 +274,6 @@
   deadline: TBA
   comment: CFP not yet released; MobiHoc 2026 (Tokyo) deadline was April 20, 2026 (expect ~April 2027)
   tags: [MOBILE, NET]
-
-- name: ICDCS
-  description: IEEE International Conference on Distributed Computing Systems
-  year: 2027
-  date: "July 5-8"
-  place: Melbourne, Australia
-  link: https://icdcs2027.icdcs.org/
-  deadline: TBA
-  comment: ICDCS 2027 site live (Important Dates all TBD); submission deadline not yet posted (expect ~January 2027)
-  tags: [CLOUD, OS, DIS]
 
 - name: SOSP
   description: ACM Symposium on Operating Systems Principles
