@@ -1,6 +1,6 @@
 ---
 # Computer systems research conference deadlines
-# Last refreshed: 2026-11-23
+# Last refreshed: 2026-11-30
 #
 # Format notes (see README.md):
 #   - deadline: "YYYY-MM-DD HH:MM" (24h). Use "TBA" when the next CFP is unpublished.
@@ -17,8 +17,8 @@
   date: "May 24-27"
   place: Dallas-Fort Worth, Texas, USA
   link: https://hpcclab.org/ccgrid27/
-  deadline: "2026-12-01 23:59"
-  comment: Abstract registration November 24 (AoE)
+  deadline: "2026-12-08 23:59"
+  comment: Full paper deadline extended to December 8 (AoE); abstract extended to December 1. No clock time on CFP (treating as 23:59 AoE)
   tags: [HPC, PAR, CLOUD]
 
 - name: VLDB
@@ -126,6 +126,16 @@
   deadline: "2027-02-02 23:59"
   comment: CFP published; single hard deadline Feb 2 2027 (no time/timezone stated on CFP, treating as 23:59 AoE, verify closer); no separate abstract
   tags: [NET]
+
+- name: SC
+  description: International Conference for High Performance Computing, Networking, Storage and Analysis
+  year: 2027
+  date: "November 14-19"
+  place: Denver, Colorado, USA
+  link: https://sc27.supercomputing.org/
+  deadline: "2027-04-01 23:59"
+  comment: Technical Papers; full paper April 1, 2027 (no extensions), abstract March 25. All deadlines 11:59pm AoE
+  tags: [HPC]
 
 # --- Awaiting next CFP (deadline TBA; weekly refresh will fill these in) ---
 
@@ -261,6 +271,7 @@
   description: ACM International Conference on Mobile Computing and Networking
   year: 2027
   date: "October 18-22"
+  place: Athens, Greece
   link: https://www.sigmobile.org/mobicom/2027/cfp.html
   deadline: TBA
   comment: Summer cycle closed (paper Sep 2, 2026); Winter cycle abstract/paper deadlines still TBD on official CFP (expect ~late February 2027)
@@ -283,16 +294,6 @@
   deadline: TBA
   comment: SOSP 2026 (Seoul) deadline has passed; SOSP 2027 CFP not yet released
   tags: [OS]
-
-- name: SC
-  description: International Conference for High Performance Computing, Networking, Storage and Analysis
-  year: 2027
-  date: "November 14-19"
-  place: Denver, Colorado, USA
-  link: https://supercomputing.org/
-  deadline: TBA
-  comment: SC 2026 (Chicago) deadline has passed; SC 2027 papers CFP not yet released (expect ~April 2027)
-  tags: [HPC]
 
 - name: HPDC
   description: ACM International Symposium on High-Performance Parallel and Distributed Computing
