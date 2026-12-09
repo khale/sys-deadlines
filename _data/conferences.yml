@@ -1,6 +1,6 @@
 ---
 # Computer systems research conference deadlines
-# Last refreshed: 2026-11-30
+# Last refreshed: 2026-12-09
 #
 # Format notes (see README.md):
 #   - deadline: "YYYY-MM-DD HH:MM" (24h). Use "TBA" when the next CFP is unpublished.
@@ -11,72 +11,6 @@
 
 # --- Confirmed upcoming deadlines ---
 
-- name: CCGrid
-  description: IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing
-  year: 2027
-  date: "May 24-27"
-  place: Dallas-Fort Worth, Texas, USA
-  link: https://hpcclab.org/ccgrid27/
-  deadline: "2026-12-08 23:59"
-  comment: Full paper deadline extended to December 8 (AoE); abstract extended to December 1. No clock time on CFP (treating as 23:59 AoE)
-  tags: [HPC, PAR, CLOUD]
-
-- name: VLDB
-  description: International Conference on Very Large Data Bases (PVLDB Vol. 20)
-  year: 2027
-  date: "August 23-27"
-  place: Athens, Greece
-  timezone: America/Los_Angeles
-  link: https://www.vldb.org/2027/important-dates.html
-  deadline:
-    - "2026-12-01 17:00"
-    - "2027-01-01 17:00"
-    - "2027-02-01 17:00"
-    - "2027-03-01 17:00"
-  comment: PVLDB Vol. 20 rolling monthly deadlines (1st of each month, 5pm PT, through March 2027); abstract due the 25th prior
-  tags: [DB, STOR]
-
-- name: MobiSys
-  description: ACM International Conference on Mobile Systems, Applications, and Services
-  year: 2027
-  date: "June 21-25"
-  place: Ho Chi Minh City, Vietnam
-  link: https://www.sigmobile.org/mobisys/2027/call_for_papers/
-  deadline: "2026-12-04 23:59"
-  comment: Single round; abstract registration November 27 (AoE), no extensions
-  tags: [MOBILE, NET]
-
-- name: Middleware
-  description: ACM/IFIP International Middleware Conference
-  year: 2027
-  date: "December 13-17"
-  place: Kyoto, Japan
-  link: https://middleware-conf.github.io/2027/
-  deadline: "2026-12-04 23:59"
-  comment: Winter cycle (Cycle 1), abstract November 27. No timezone stated on CFP (treating as 23:59 AoE). Summer cycle paper June 4, 2027
-  tags: [OS, NET]
-
-- name: ICS
-  description: ACM International Conference on Supercomputing
-  year: 2027
-  date: "June 5-8"
-  place: Atlanta, Georgia, USA
-  link: https://klab-ai3.github.io/ics2027/
-  deadline: "2026-12-07 23:59"
-  comment: Part of ACM FCRC 2027; abstract December 1 (AoE), first cycle
-  tags: [HPC]
-
-- name: OSDI
-  description: USENIX Symposium on Operating Systems Design and Implementation
-  year: 2027
-  date: "July 7-9"
-  place: Baltimore, Maryland, USA
-  timezone: America/New_York
-  link: https://www.usenix.org/conference/osdi27/call-for-papers
-  deadline: "2026-12-08 17:59"
-  comment: Abstract registration December 1; deadline stated 5:59pm EST. Single cycle (firm, no extensions)
-  tags: [OS]
-
 - name: ISPASS
   description: IEEE International Symposium on Performance Analysis of Systems and Software
   year: 2027
@@ -86,6 +20,20 @@
   deadline: "2026-12-18 23:59"
   comment: Single cycle; full paper December 18, abstract (required) December 11 (AoE)
   tags: [MEAS, ARCH]
+
+- name: VLDB
+  description: International Conference on Very Large Data Bases (PVLDB Vol. 20)
+  year: 2027
+  date: "August 23-27"
+  place: Athens, Greece
+  timezone: America/Los_Angeles
+  link: https://www.vldb.org/2027/important-dates.html
+  deadline:
+    - "2027-01-01 17:00"
+    - "2027-02-01 17:00"
+    - "2027-03-01 17:00"
+  comment: PVLDB Vol. 20 rolling monthly deadlines (1st of each month, 5pm PT, through March 2027); abstract due the 25th prior. December 1 round has passed
+  tags: [DB, STOR]
 
 - name: SIGMETRICS
   description: ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems
@@ -137,7 +85,54 @@
   comment: Technical Papers; full paper April 1, 2027 (no extensions), abstract March 25. All deadlines 11:59pm AoE
   tags: [HPC]
 
+- name: Middleware
+  description: ACM/IFIP International Middleware Conference
+  year: 2027
+  date: "December 13-17"
+  place: Kyoto, Japan
+  link: https://middleware-conf.github.io/2027/
+  deadline: "2027-06-04 23:59"
+  comment: Summer cycle (Cycle 2), abstract May 28, 2027; full paper June 4, 2027. Winter cycle (Dec 4, 2026) has closed. No timezone stated on CFP (treating as 23:59 AoE)
+  tags: [OS, NET]
+
 # --- Awaiting next CFP (deadline TBA; weekly refresh will fill these in) ---
+
+- name: OSDI
+  description: USENIX Symposium on Operating Systems Design and Implementation
+  year: 2028
+  date: TBA
+  link: https://www.usenix.org/conferences/calls-for-papers
+  deadline: TBA
+  comment: OSDI '27 full-paper deadline (December 8, 2026, 5:59pm EST) has passed; single cycle. OSDI '28 CFP not yet released (expect ~late 2027, US Eastern)
+  tags: [OS]
+
+- name: ICS
+  description: ACM International Conference on Supercomputing
+  year: 2027
+  date: "June 5-8"
+  place: Atlanta, Georgia, USA
+  link: https://klab-ai3.github.io/ics2027/
+  deadline: TBA
+  comment: ICS 2027 (part of ACM FCRC) paper deadline (December 7, 2026, AoE) has passed; official site lists a single cycle. ICS 2025/2026 ran a second (~January) cycle, but none is posted for 2027 yet
+  tags: [HPC]
+
+- name: CCGrid
+  description: IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing
+  year: 2028
+  date: TBA
+  link: https://hpcclab.org/ccgrid27/
+  deadline: TBA
+  comment: CCGrid 2027 full-paper deadline (December 8, 2026, AoE) has passed; single cycle, no extensions. CCGrid 2028 CFP not yet released (expect ~late 2027)
+  tags: [HPC, PAR, CLOUD]
+
+- name: MobiSys
+  description: ACM International Conference on Mobile Systems, Applications, and Services
+  year: 2028
+  date: TBA
+  link: https://www.sigmobile.org/mobisys/
+  deadline: TBA
+  comment: MobiSys 2027 paper deadline (December 4, 2026, AoE) has passed; single round, no extensions. MobiSys 2028 CFP not yet released (expect ~late 2027)
+  tags: [MOBILE, NET]
 
 - name: PLDI
   description: ACM SIGPLAN Conference on Programming Language Design and Implementation
