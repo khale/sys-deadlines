@@ -1,6 +1,6 @@
 ---
 # Computer systems research conference deadlines
-# Last refreshed: 2026-12-09
+# Last refreshed: 2026-12-29
 #
 # Format notes (see README.md):
 #   - deadline: "YYYY-MM-DD HH:MM" (24h). Use "TBA" when the next CFP is unpublished.
@@ -10,16 +10,6 @@
 #
 
 # --- Confirmed upcoming deadlines ---
-
-- name: ISPASS
-  description: IEEE International Symposium on Performance Analysis of Systems and Software
-  year: 2027
-  date: "May 9-11"
-  place: New York, New York, USA
-  link: https://ispass.org/2027/cfp/
-  deadline: "2026-12-18 23:59"
-  comment: Single cycle; full paper December 18, abstract (required) December 11 (AoE)
-  tags: [MEAS, ARCH]
 
 - name: VLDB
   description: International Conference on Very Large Data Bases (PVLDB Vol. 20)
@@ -75,6 +65,16 @@
   comment: CFP published; single hard deadline Feb 2 2027 (no time/timezone stated on CFP, treating as 23:59 AoE, verify closer); no separate abstract
   tags: [NET]
 
+- name: FAST
+  description: USENIX Conference on File and Storage Technologies
+  year: 2028
+  date: "February 28-March 1"
+  place: Seattle, Washington, USA
+  link: https://www.usenix.org/conference/fast28/call-for-papers
+  deadline: "2027-03-16 23:59"
+  comment: FAST '28 CFP published; Spring cycle full paper March 16, 2027 (23:59 AoE), no separate abstract; Fall cycle September 7, 2027. Conference Feb 28-Mar 1, 2028, Seattle
+  tags: [OS, STOR]
+
 - name: SC
   description: International Conference for High Performance Computing, Networking, Storage and Analysis
   year: 2027
@@ -97,6 +97,15 @@
 
 # --- Awaiting next CFP (deadline TBA; weekly refresh will fill these in) ---
 
+- name: ISPASS
+  description: IEEE International Symposium on Performance Analysis of Systems and Software
+  year: 2028
+  date: TBA
+  link: https://ispass.org/
+  deadline: TBA
+  comment: ISPASS 2027 full-paper deadline (December 18, 2026, AoE) has passed; single cycle. ISPASS 2028 CFP not yet released (expect ~December 2027, AoE)
+  tags: [MEAS, ARCH]
+
 - name: OSDI
   description: USENIX Symposium on Operating Systems Design and Implementation
   year: 2028
@@ -108,12 +117,11 @@
 
 - name: ICS
   description: ACM International Conference on Supercomputing
-  year: 2027
-  date: "June 5-8"
-  place: Atlanta, Georgia, USA
+  year: 2028
+  date: TBA
   link: https://klab-ai3.github.io/ics2027/
   deadline: TBA
-  comment: ICS 2027 (part of ACM FCRC) paper deadline (December 7, 2026, AoE) has passed; official site lists a single cycle. ICS 2025/2026 ran a second (~January) cycle, but none is posted for 2027 yet
+  comment: ICS 2027 paper deadline (December 7, 2026, AoE) has passed; single cycle confirmed (no January second round posted). ICS 2028 CFP not yet released (expect ~December 2027/January 2028, AoE)
   tags: [HPC]
 
 - name: CCGrid
@@ -206,16 +214,6 @@
   comment: Both EuroSys 2027 (Rabat) cycles closed (Fall paper Sep 24, 2026 was last); EuroSys 2028 CFP not yet released (historically two cycles ~spring and ~fall, AoE)
   tags: [OS, DIS, ARCH]
 
-- name: FAST
-  description: USENIX Conference on File and Storage Technologies
-  year: 2028
-  date: "February 28-March 1"
-  place: Seattle, Washington, USA
-  link: https://www.usenix.org/conference/fast28/call-for-papers
-  deadline: TBA
-  comment: Both FAST '27 cycles closed (Fall paper Sep 15, 2026 was last); FAST '28 CFP not yet released (expect Spring cycle ~mid-March 2027, US Pacific/Eastern, no separate abstract)
-  tags: [OS, STOR]
-
 - name: NSDI
   description: USENIX Symposium on Networked Systems Design and Implementation
   year: 2028
@@ -223,7 +221,7 @@
   place: Santa Clara, California, USA
   link: https://www.usenix.org/conference/nsdi28/call-for-papers
   deadline: TBA
-  comment: Both NSDI '27 cycles closed (Fall paper Sep 17, 2026 was last); NSDI '28 CFP not yet released (expect Spring cycle ~late April 2027, 11:59pm US Eastern)
+  comment: Both NSDI '27 cycles closed (Fall paper Sep 17, 2026 was last); NSDI '28 dates confirmed (May 9-11, 2028, Santa Clara) but CFP/deadlines not yet posted (expect Spring cycle ~late April 2027, 11:59pm US Eastern)
   tags: [NET]
 
 - name: MICRO
